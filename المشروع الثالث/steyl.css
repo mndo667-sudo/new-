@@ -1,0 +1,472 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+    background-color:black;
+}
+header{
+    background-color:rgb(22, 21, 21);
+    display:flex;
+    width: 100%;
+    position:fixed;
+    z-index: 999;
+    justify-content: space-between;
+    text-align: center;
+    padding: 20px 150px;
+    height: 60px;
+    
+
+}
+.log{
+    text-decoration: none;
+    font-size: 2em;
+    font-weight: 700;
+    font-family:Arial, Helvetica, sans-serif;
+    color: rgba(236, 228, 228, 0.432);
+
+}
+.nav a{text-decoration: none;
+    color: rgb(253, 241, 241);
+    font-size: 1.5em;
+    font-weight: 500;
+    padding: 10px;;
+
+}
+.nav a :hover{
+    border-bottom: 2px solid cornflowerblue;
+}
+/* div */
+.upto{ 
+    
+    width: 100%;
+    
+}
+
+
+.vf-container{
+    background-image:url(img_4.jpg) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    height: 600px;
+    
+    
+}
+.dis{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-direction:column;
+    
+    height: 80%;
+
+}
+.dis h1{
+    font-size: 4em;
+    color: rgba(255, 255, 255, 0.486);
+    margin-top: 50px;
+}
+.input{
+    margin-top: 150px;
+    padding-top: 50px;
+    ;
+}
+.whts{
+    width: 300px;
+    height: 100px;
+    border-radius: 40px;
+    background: none;
+    font-size: 1.5em;
+    text-align: center;
+}
+/* التاني */
+.container{display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    text-align: center;
+    margin: 50px;
+
+    justify-content: space-between;
+
+}
+.rdr{
+    background-image:url(neww.jpg) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 1px rgb(250, 243, 240) solid;
+    width: 37em;
+    height: 500px;
+     transition: 0.8s ease;
+     background-attachment:local;
+
+
+}
+.sdf{
+    background-image:url(image.jpg) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 1px rgb(236, 232, 230) solid;
+    width: 37em;
+    height: 500px;
+     transition: 0.7s ease;
+
+}
+.rdr h1{
+    text-align: center;
+    font-size: 4.5em;
+    margin-top: 40%;
+    font-weight: 800;
+}
+.sdf h1{
+    
+    text-align: center;
+    font-size: 4.5em;
+    margin-top: 40%;
+    font-weight: 800;
+
+}
+.sdf:hover{
+    transform: scale(1.1);
+    
+
+}
+.rdr:hover{transform: scale(1.1);
+
+}
+/* nampr 3 */
+.fall{
+    background-image:url(asyd.jpg) ;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 400px;
+    background-attachment: fixed;
+}
+.fall h1{
+    text-align: center;
+    color:white;
+    font-size: 3em;
+    
+
+}
+.row-container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    text-align: center;
+    align-items: center;
+    justify-content:space-around;
+    margin-top: 50px;
+    margin: 200px;
+
+}
+.row-container h2{
+    color: white;
+    font-size: 2.5em;
+    margin: 30px;
+}
+.row-container i{
+    color: rgba(255, 255, 255, 0.911);
+    font-size: 3em;
+    font-weight: 900;
+    
+
+}
+/* al rbp */
+.new{margin: 20px;
+    padding: 30px;
+    
+ ;}
+ .out-container h1{
+    color: white;
+    text-align: center;
+    font-size: 4em;
+
+ }
+ .out-container p{
+    color: rgba(255, 255, 255, 0.582);
+    text-align: center;
+    text-decoration: solid;
+    font-size: 3em;
+ }
+ .alll{
+    text-align: center;
+    margin: 40px;
+    padding: 10px;
+
+ }
+ .shoes{
+    width: 140px;
+    height: 30px;
+    border-radius: 20px;
+    background-color: rgba(145, 115, 74, 0.842);
+    font-style: oblique;
+    font-size: 1em;
+    text-align: center;
+    margin: 5px;
+    
+ }
+ .shoes:hover{
+    background-color: chocolate;
+    border-radius: 10px;
+
+    
+ }
+ /* al hms */
+ .box{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+ }
+ .card{
+    width:auto;
+    border-radius: 10px;
+    padding: 1.3em ;
+    background-size: cover;
+ }
+ .card img{
+    width: 300px;
+    padding: 10px;
+    box-shadow: inset;
+    
+ }
+ .card i{
+    font-size: 1.5em;
+    text-align:center;
+    color: aqua;
+    background-color: black;
+    border-radius: 20px;
+    background-size: cover;
+    margin: 10px;
+ }
+ .card h3{
+    color: white;
+    font-size: 1.5em;
+    text-align: justify;
+
+ }
+ .card p{
+    color: rgba(255, 255, 255, 0.555);
+    font-size: 1.5em;
+    font-style: italic;
+    margin: 10px;;
+ }
+ /* al sads */
+ .follow{
+    background-image:url(lovepik.jpg) ;
+    background-size: cover;
+    height: 750px;
+    background-attachment: fixed;
+    
+
+
+ }
+ .bbg-container{
+    position: absolute;
+    left: 40%;
+    right: 20px;
+    padding: 80px;
+    margin: 10px;
+    
+
+ }
+ .sed{
+    margin: 40px;
+    
+ }
+ .sed h2{
+    color: rgb(65, 83, 14);
+    font-size: 2.5em;
+    font-weight: 800;
+ }
+ .sed p{
+    text-align:start;
+    font-size:1.5em;
+    margin: 0.4em;
+    font-style:oblique;
+    font-weight: 800;
+ }
+ .enter{
+    width: 300px;
+    margin: 10px;
+    height: 40px;
+    color:rgba(0, 0, 0, 0.432);
+    font-size: 1em;
+    border-radius: 20px;
+    
+ }
+ .subs{
+    background-color: rgba(245, 89, 17, 0.925);
+    width: 200px;
+    height: 40px;;
+    border-radius: 20px;
+
+ }
+ .put{
+    padding: 10px;
+    display: flex;
+    
+    margin: 50px;
+    font-size:2em;
+
+    
+
+    
+    
+ }
+ .put i{
+    background:none;
+    border-radius: 30px;
+    width:60px;
+    border: 1px solid;
+    padding: 10px;
+    margin: 10px;;
+    
+ }
+ .put i:hover{
+    background-color: rgb(243, 84, 10);
+
+ }
+ /* al sabg */
+ .mov-container{
+    display: flex;
+    width: 100px;;
+    height: 80px;
+    gap: 40px;
+    animation: slide 15s linear infinite;
+    
+    
+ }
+ .mov-container img{
+    padding: 5px;
+    margin: 0px;
+    
+    width: 800px;
+    height:100px;
+    border: 2px solid;
+    object-fit: contain;
+
+
+    
+
+ 
+}
+@keyframes slide{
+    0%{transform: translateX(5px);}
+    50%{transform: translateX(-50px);}
+    100%{transform: translateX(50px);}
+}
+/* ndjknk */
+.hoot-container{
+    padding: 10px;;
+    margin: 20px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content:space-around;
+}
+.hoot-card{
+    
+    height: 400px;
+    width: 500px;
+    overflow: hidden;
+    margin: 30px;
+    background-color: rgba(22, 21, 20, 0.425);
+    
+}
+.hoot-card h2{
+    color: rgb(211, 211, 226);
+    font-size: 1.5em;
+    margin: 10px;
+    font-weight: 800;
+}
+.hoot-card i{
+    font-size: 2em;
+    margin-top: 15px;
+    color: rgb(85, 80, 80);
+    margin-left: 20px;
+}
+.hoot-card p{
+    color: blue;
+    margin-top: 15px;
+    font-size: 1em;
+    text-align:justify;
+
+}
+/* end */
+.prod{
+    background-image:url(syed22.jpg) ;
+    background-size: cover;
+    height: 400px;
+
+
+}
+.prod-container{
+    display:flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content:space-around;
+    padding: 40px;
+    margin: 60px;;
+    
+}
+.shirt img{width: 150px;
+    border-radius: 10px;
+    transition: 0.3s;
+
+}
+.shirt img:hover{
+    transform: scale(1.1);
+    box-shadow: 0 4px 10px cornsilk;
+}
+.evel{
+    padding: 1px;
+    width: 300px;
+}
+.products{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap: 30px;
+
+    
+    
+    
+}
+.evel h1{
+    color: beige;
+    font-size: 5em;
+    font-style:oblique;
+    font-weight: 900;
+
+}
+.evel p{
+    color: azure;
+    font-size: 1.5em;
+    text-align:start;
+    
+}
+.shirt h2{
+    color: antiquewhite;
+    padding: 25px;
+    font-size: 2em;
+}
+.shirt a{
+    text-decoration: none;
+    color: rgb(234, 248, 243);
+    font-size: 1.5em;
+    
+    
+}
+.shirt a :hover{
+    border-bottom:1px chocolate solid;
+}
+
+
+
+    
+
+
